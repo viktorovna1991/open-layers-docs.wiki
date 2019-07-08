@@ -4,8 +4,8 @@
  this.map.on('singleclick', (evt): any => {
       const coordinate = toLonLat(evt.coordinate);
       content.innerHTML =
-        `<p>Текущие координаты:</p>
-        <code> ${coordinate} </code>`;
+        \`<p>Текущие координаты:</p>
+        <code> ${coordinate} </code>\`;
       overlay.setPosition(coordinate);
     });
 `
